@@ -1,1 +1,10 @@
-Security
+### Security Audits
+
+* **May  2014**: [Penetration test of Firefox add-on](https://www.mailvelope.com/Mailvelope-iSEC-Final-v1.2.pdf) by iSECpartners
+* **Feb. 2014**: [Security audit of OpenPGP.js](https://github.com/openpgpjs/openpgpjs/wiki/Cure53-security-audit) by Cure53
+* **Feb. 2013**: [Penetration test of Chrome extension](https://cure53.de/pentest-report_mailvelope.pdf) by Cure53
+
+### Fixed vulnerabilities
+
+* **Integrated documentation page can access privileged API**. _(fixed in Mailvelope v0.11.0)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/Integrated-documentation-page-can-access-privileged-API)
+* **EME PKCS1 v1_5 padding bug in OpenPGP.js**. _(fixed in Mailvelope v0.8.0)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/Analysis-of-EME-PKCS1-v1_5-padding-bug-in-OpenPGP.js-in-the-case-of-Mailvelope) and [blog post](https://www.mailvelope.com/blog/release-v0.8.0).
