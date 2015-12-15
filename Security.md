@@ -6,6 +6,7 @@
 
 ### Fixed vulnerabilities
 
+* **XSS via HTML file download link**. _(fixed in Mailvelope v1.3.2)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/XSS-via-HTML-file-download-link)
 * **Bug in S2K allows decryption of malformed private key backup messages**. _(fixed in Mailvelope v1.2.0)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/Bug-in-S2K-allows-decryption-of-malformed-private-key-backup-messages)
 * **Integrated documentation page can access privileged API**. _(fixed in Mailvelope v0.11.0)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/Integrated-documentation-page-can-access-privileged-API)
 * **EME PKCS1 v1_5 padding bug in OpenPGP.js**. _(fixed in Mailvelope v0.8.0)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/Analysis-of-EME-PKCS1-v1_5-padding-bug-in-OpenPGP.js-in-the-case-of-Mailvelope) and [blog post](https://www.mailvelope.com/blog/release-v0.8.0).
