@@ -68,4 +68,4 @@ If you find a mistake, want to add a provider or want to correct some informatio
 
 ----
 
-also available [in a GitHub Gist](https://gist.github.com/rugk/15ed0296a5e1ab7a204d).
+also available [as a GitHub Gist](https://gist.github.com/rugk/15ed0296a5e1ab7a204d)
