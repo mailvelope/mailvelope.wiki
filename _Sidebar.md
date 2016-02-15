@@ -1,4 +1,4 @@
-**[Home](https://github.com/mailvelope/mailvelope/wiki/)**
+**[Home](/)**
 
-**[API support](https://github.com/mailvelope/mailvelope/wiki/E-mail-providers-which-are-using-the-Mailvelope-API)**  
-**[Security](https://github.com/mailvelope/mailvelope/wiki/Security)**
+**[API support](/E-mail-providers-which-are-using-the-Mailvelope-API)**  
+**[Security](/Security)**
