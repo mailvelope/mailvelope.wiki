@@ -33,7 +33,7 @@ Provider                               | Encryption | Decryption | Signing | Set
 [Web.de][webde_1]                      | yes        | yes        | N/A     | yes         | yes                 | from internal directory         | N/A           | yes
 
 ## Contribute
-If you find a mistake, want to add a provider or want to correct some information, feel free to do so. Especially the `N/A` parts show you where information is missing. You can fork this gist and create pull requests.
+If you find a mistake, want to add a provider or want to correct some information, feel free to do so. Especially the `N/A` parts show you where information is missing.
 
 [mailvelope_web]: https://www.mailvelope.com
 [mailvelope_github]: https://www.mailvelope.com
