@@ -1,4 +1,4 @@
-This document lists all providers which implement the [Mailvelope API][mailvelope_api]. [Mailvelope][mailvelope_web] is an [open-source][mailvelope_github] browser addon, which allows you to encrypt mails directly in your browser using PGP.
+This document lists all providers which implement the [Mailvelope API][mailvelope_api]. Note that you can basically use Mailvelope with any mail provider, but using a mail provider, where you can use the API, has several advantages like a better usability and additional features.
 
 ## Implementation
 You can find the official list of providers Mailvelope cooperates with [on the Mailvelope website][mailvelope_coop].
@@ -33,7 +33,8 @@ Provider                               | Encryption | Decryption | Signing | Set
 [Web.de][webde_1]                      | yes        | yes        | N/A     | yes         | yes                 | from internal directory         | N/A           | yes
 
 ## Contribute
-If you find a mistake, want to add a provider or want to correct some information, feel free to do so. Especially the `N/A` parts show you where information is missing.
+If you find a mistake, want to add a provider or want to correct some information, feel free to do so. Especially the `N/A` parts show you where information is missing.  
+Please link directly to the source if there is one and place a links as references at the bottom of the markdown file. Also keep it readable in plain-text by using spaces to format the tables. Generally using a tool for tidying markdown code such as [tidy-markdown](https://github.com/slang800/tidy-markdown) is recommend.
 
 [mailvelope_web]: https://www.mailvelope.com
 [mailvelope_github]: https://www.mailvelope.com
@@ -65,7 +66,3 @@ If you find a mistake, want to add a provider or want to correct some informatio
 [webde_3]: https://github.com/mailvelope/mailvelope/blob/master/common/res/defaults.json#L15-L25
 [webde_demail_1]: https://de-mail.web.de
 [webde_demail_2]: https://github.com/mailvelope/mailvelope/blob/master/common/res/defaults.json#L135-L145
-
-----
-
-also available [as a GitHub Gist](https://gist.github.com/rugk/15ed0296a5e1ab7a204d)
