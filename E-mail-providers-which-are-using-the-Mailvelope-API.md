@@ -34,7 +34,7 @@ Provider                               | Encryption | Decryption | Signing | Set
 
 ## Contribute
 If you find a mistake, want to add a provider or want to correct some information, feel free to do so. Especially the `N/A` parts show you where information is missing.  
-Please link directly to the source if there is one and place a links as references at the bottom of the markdown file. Also keep it readable in plain-text by using spaces to format the tables. Generally using a tool for tidying markdown code such as [tidy-markdown](https://github.com/slang800/tidy-markdown) is recommend.
+Please link directly to the source if there is one and place a links as references at the bottom of the markdown file. Also keep it readable in plain-text by using spaces to format the tables. Generally using a tool for tidying markdown code such as [tidy-markdown](https://github.com/slang800/tidy-markdown) is recommend. Additionally you should sort the tables by the provider name in alphabetical order.
 
 [mailvelope_web]: https://www.mailvelope.com
 [mailvelope_github]: https://www.mailvelope.com
