@@ -6,4 +6,4 @@ Find information about security audits and fixed vulnerabilities in the [securit
 For a list of providers, which use the Mailvelope API [look into the API support section](https://github.com/mailvelope/mailvelope/wiki/E-mail-providers-which-are-using-the-Mailvelope-API).
 
 Some known paid projects related to Mailvelope are documented:
- * [MW18 contract](mw18) since January 2018: crypto HTML-forms, native GnuPG option, improved OpenPGPjs.
+ * [MW2018 contract](mw2018) since January 2018: crypto HTML-forms, native GnuPG option, improved OpenPGPjs.
