@@ -1,12 +1,13 @@
 ### Security Audits
 
-* **Dec. 2015**: Security Audit of Mailvelope by Cure53
-* **Jul. 2015**: Security Audit of Mailvelope API by Cure53
-* **Dec. 2014**: Security Audit of Mailvelope API by Cure53
-* **Oct. 2014**: Pentest Mailvelope integrated editor by Cure53
-* **May  2014**: [Penetration test of Firefox add-on](https://www.mailvelope.com/Mailvelope-iSEC-Final-v1.2.pdf) by iSECpartners
-* **Feb. 2014**: [Security audit of OpenPGP.js](https://github.com/openpgpjs/openpgpjs/wiki/Cure53-security-audit) by Cure53
-* **Feb. 2013**: [Penetration test of Chrome extension](https://cure53.de/pentest-report_mailvelope.pdf) by Cure53
+* **Feb. 2017**: Security Audit of Mailvelope by Cure53 (Posteo)
+* **Dec. 2015**: Security Audit of Mailvelope by Cure53 (1und1)
+* **Jul. 2015**: Security Audit of Mailvelope API by Cure53 (1und1)
+* **Dec. 2014**: Security Audit of Mailvelope API by Cure53 (1und1)
+* **Oct. 2014**: Pentest Mailvelope integrated editor by Cure53 (1und1)
+* **May  2014**: [Penetration test of Firefox add-on](https://www.mailvelope.com/Mailvelope-iSEC-Final-v1.2.pdf) by iSECpartners (OTF)
+* **Feb. 2014**: [Security audit of OpenPGP.js](https://github.com/openpgpjs/openpgpjs/wiki/Cure53-security-audit) by Cure53 (OTF)
+* **Feb. 2013**: [Penetration test of Chrome extension](https://cure53.de/pentest-report_mailvelope.pdf) by Cure53 (OTF)
 
 ### Fixed vulnerabilities
 
