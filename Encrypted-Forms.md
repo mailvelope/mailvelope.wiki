@@ -1,0 +1,2 @@
+The encrypted forms feature is available in Mailvelope v3.0.0, see documentation for details:  
+[Mailvelope-Encrypted-Form-Documentation.v1.2.0.pdf](files/Mailvelope-Encrypted-Form-Documentation.v1.2.0.pdf)
