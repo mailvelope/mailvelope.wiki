@@ -3,7 +3,7 @@ You can download the actual version of translations in PDF format.
 **Azerbaijani (az)**
 
 * [documentation(v3.2)](files/docu_az_v3.2.pdf "PDF")
-documentation(v3.2)
+
 * FAQ (V3.2)
 
 **Thai (th)**
