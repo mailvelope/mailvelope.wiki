@@ -1,6 +1,8 @@
 Welcome to the Mailvelope Wiki!
 
-The Mailvelope documentation is hosted at the website: [https://www.mailvelope.com/help](http://www.mailvelope.com/help)
+The Mailvelope documentation and the FAQ is hosted at the website in English, German, French and Spanish: [https://www.mailvelope.com/help](http://www.mailvelope.com/help)
+
+For some other languages translations of the documentation and the FAQ can be found here in PDF Format.
 
 Find information about security audits and fixed vulnerabilities in the [security section](https://github.com/mailvelope/mailvelope/wiki/Security).  
 For a list of providers, which use the Mailvelope API [look into the API support section](https://github.com/mailvelope/mailvelope/wiki/E-mail-providers-which-are-using-the-Mailvelope-API).
