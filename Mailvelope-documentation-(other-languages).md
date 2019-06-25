@@ -25,7 +25,7 @@ You can download the actual version of translations in PDF format.
 * FAQ (v3.2)
 
 
-We're including here all translations of the mailvelope FAQ and documentation files, currently available through the work of [localizationlab.org](https://localizationlab.org) on [transifex.com](https://transifex.com). Please note, that the translations may be outdated due to the ongoing process of development on mailvelope. The version numbers indicate the version of mailvelope they are originally written for. 
+We're including here all translations of the mailvelope FAQ and documentation files, currently available through the work of [localizationlab.org](https://www.localizationlab.org/) on [transifex.com](https://transifex.com). Please note, that the translations may be outdated due to the ongoing process of development on mailvelope. The version numbers indicate the version of mailvelope they are originally written for. 
 If you're missing a language, you may consider contributing on transifex.com
 
 Due to the automatic process the PDF files are created, formatting of the documents is far from beeing perfect. If you built a better version, don't hesitate to send it to us, so we can upload it here.
