@@ -7,7 +7,8 @@ You can download the actual version of translations in PDF format.
 
 **Thai (th)**
 
-* documentation(v3.2)
+*[documentation(v3.2)](files/docu_thai_v3.2.pdf "PDF")
+
 
 **Japanese (ja)**
 
