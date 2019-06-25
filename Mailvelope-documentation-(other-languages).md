@@ -18,7 +18,7 @@ You can download the actual version of translations in PDF-Format.
 
 * dokumentation(V3.2)
 
-**Persian**
+**Persian (fa)**
 
 * dokumentation(V3.2)
 * FAQ (V3.2)
