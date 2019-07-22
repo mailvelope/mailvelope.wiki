@@ -27,7 +27,7 @@ You can download the actual version of translations in PDF format.
 
 **Russian (ru)**
 
-* [documentation(v3.2](files/docu_ru_v3.2.pdf)
+* [documentation(v3.2)](files/docu_ru_v3.2.pdf)
 
 **Thai (th)**
 
