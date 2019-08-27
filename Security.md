@@ -12,6 +12,10 @@
 
 ### Fixed vulnerabilities
 
+* **Clickjacking ([CVE-2019-9147](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-9147))**. _(fixed in Mailvelope v3.1.0)_
+* **Missing Message and Key Validity Checks ([CVE-2019-9148](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-9148))**. _(fixed in Mailvelope v3.3.0)_
+* **Private Key Operations Require no User Interaction ([CVE-2019-9149](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-9149))**. _(fixed in Mailvelope v3.3.0)_
+* **Key Import User Interaction Bypass ([CVE-2019-9150](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-9150))**. _(fixed in Mailvelope v3.3.0)_
 * **XSS via HTML file download link**. _(fixed in Mailvelope v1.3.2)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/XSS-via-HTML-file-download-link)
 * **Bug in S2K allows decryption of malformed private key backup messages**. _(fixed in Mailvelope v1.2.0)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/Bug-in-S2K-allows-decryption-of-malformed-private-key-backup-messages)
 * **Integrated documentation page can access privileged API**. _(fixed in Mailvelope v0.11.0)_ [Detailed analysis](https://github.com/mailvelope/mailvelope/wiki/Integrated-documentation-page-can-access-privileged-API)
