@@ -1,5 +1,6 @@
 ### Security Audits
 
+* **Feb. 2019**: [Security Audit of Mailvelope by SEC Consult](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/Studies/Mailvelope_Extensions/Mailvelope_Extensions_pdf.html) (BSI)
 * **Feb. 2017**: Security Audit of Mailvelope by Cure53 (Posteo)
 * **Dec. 2015**: Security Audit of Mailvelope by Cure53 (1und1)
 * **Jul. 2015**: Security Audit of Mailvelope API by Cure53 (1und1)
