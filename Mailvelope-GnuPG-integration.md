@@ -1,4 +1,3 @@
-# GnuPG integration ( Mailvelope >= 3.0 )
 
 Mailvelope 3.0 added the option to directly use the native GnupGP backend. This page contains installation instructions and should serve as a knowledge collection for debugging if it does not work as expected.
 
