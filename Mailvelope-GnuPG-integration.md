@@ -78,6 +78,16 @@ For macOS store the file in: `~/Library/Application Support/Mozilla/NativeMessag
 
 For Linux: `~/.mozilla/native-messaging-hosts/gpgmejson.json`
 
+## Settings
+
+The preferred backend can be set in the Mailvelope App -> Options -> General
+
+![](files/OpenPGP_prefs.png)
+
+After successful installation the GnuPG keyring is available in the keyring selection
+
+![](files/GnuPG_keyring_selection.png)
+
 # Debugging
 
 ## On installation, Mailvelope states 'GnuPG is not available', although it is installed.
