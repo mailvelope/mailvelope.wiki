@@ -1,54 +1,82 @@
 # GnuPG integration ( Mailvelope >= 3.0 )
 
-Mailvelope 3.0 added the option to directly use the native GnupGP backend. This page should serve as a knowledge collection for debugging if it does not work as expected.
+Mailvelope 3.0 added the option to directly use the native GnupGP backend. This page contains installation instructions and should serve as a knowledge collection for debugging if it does not work as expected.
 
 ## Short description of the integration
 
-Gpgme-json is an optional package of gpgme (GnuPG made Easy) which allows for direct communication with a browser's native Messaging protocol. For a successful integration, the native messaging application (`gpgme-json`) has to been known to the browser; also, the extension using that application has to be known to the nativeMessaging app.
+Mailvelope uses [native messaging](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging) to connect to `gpgme-json` which is an optional package of `gpgme` (GnuPG made Easy).
 
-For Windows, the browser integration is an (optional) part of Gpg4win (since 3.1.3). For linux-based distributions and macOS, packaging is still under development.
+For a successful integration, the following is required:
+* Mailvelope (min. version 3.0) is installed in the browser 
+* GnuPG (min. version 2.2) is installed on the system
+* `gpgme` (min. version 1.12.0) is installed
+* app manifest file is installed
 
-## Installation
+## Permissions
+
+Mailvelope requires the `nativeMessaging` permission in the browser:
+* for Firefox this permission is requested during the installation of Mailvelope, no further action required.
+* for Chrome this is an optional permission, go to the Mailvelope settings -> Options -> General -> OpenPGP -> "Do you prefer to use GnuPG?" -> "Allow us to check availability" and confirm the additional permission in the browser popup.
+
+## Installation of `gpgme`
 
 ### Windows
-Gpgme-json is part of Gpg4win if the component 'browser integration' is checked on installation. The installation process will create and register the manifest files for Firefox and Chrome. 
+[Gpg4win](https://www.gpg4win.de/index.html) (since version 3.1.3) has all required components for the integration with Mailvelope. **Important**: the option _"browser integration"_ has to be checked during the installation setup. This process will also create and register the app manifest files for Firefox and Chrome.
 
-If the browser integration is not installed during Gpg4win installation, the browser registration files (`gpgme-mozila.json`/ `gpgme-chrome.json`) will not be present. A re-installation would be the most comfortable way to setup the browser integration.
+If Gpg4win is already installed on the system without browser integration, then a re-installation with a current version of Gpg4win would be the most comfortable way to setup the browser integration.
 
-### macOS/ Linux
+### macOS
 
-The `gpgme-json` binary needs to be installed on your machine, and your browser needs to be aware of it. `gpgme-json` is currently part of gpgme, which you may need to build yourself. A more comfortable packaging method is currently in development.
+`gpgme` is available with the packet manager Homebrew:
 
-For the Extensions to successfully communicate with `gpgme-json`, a manifest file is needed for the browser. It contains the path to the native messaging app, and the permitted browser extension ids.
+`brew install gpgme`
 
-- Chromium/Chrome:
- The typical manifest location is in a subdirectory `NativeMessagingHosts` the chromium config path:
-    `~/.config/chromium/NativeMessagingHosts/gpgmejson.json`
-The contents are similar to this:
+Manual installation of app manifest file is required, see next section.
+
+### Linux
+
+Packaging for Linux based distributions is still under development.
+
+You may need to build `gpgme` by yourself from: https://dev.gnupg.org/source/gpgme.git
+
+Manual installation of app manifest file is required, see next section.
+
+## App manifest file
+
+For the Mailvelope extension to successfully communicate with `gpgme`, an app manifest file is needed for the browser. It contains the path to the native messaging app `gpgme-json`, and the permitted browser extension IDs (in the examples below the standard extension ID of Mailvelope is used).
+
+### Chrome
+Create a file `gpgmejson.json` with the following content. Adjust "path" to the location of your `gpgme-json`.
+
 ```
 {
   "name": "gpgmejson",
-  "description": "Javascript binding for gnupg",
+  "description": "JavaScript binding for GnuPG",
   "path": "/usr/bin/gpgme-json",
   "type": "stdio",
   "allowed_origins": ["chrome-extension://kajibbejlbohfaggdiogboambcijhkke/"]
-  }
-```
-
-- Firefox:
- The typical manifest location is: `~/.mozilla/native-messaging-hosts/gpgmejson.json`.
- The content is similar to this:
-```
-{
-  "name": "gpgmejson",
-  "description": "Javascript binding for gnupg",
-  "path": "/usr/bin/gpgme-json",
-  "type": "stdio",
-   "allowed_extensions": ["jid1-AQqSMBYb0a8ADg@jetpack"]
 }
 ```
 
-The allowed extension/origin id should be the one identifying Mailvelope, the path should point to the `gpgme-json` binary.
+For macOS store the file in: `~/Library/Application Support/Google/Chrome/NativeMessagingHosts/gpgmejson.json`
+
+For Linux: `~/.config/google-chrome/NativeMessagingHosts/gpgmejson.json`
+
+### Firefox
+Create a file `gpgmejson.json` with the following content. Adjust "path" to the location of your `gpgme-json`.
+```
+{
+  "name": "gpgmejson",
+  "description": "JavaScript binding for GnuPG",
+  "path": "/usr/bin/gpgme-json",
+  "type": "stdio",
+  "allowed_extensions": ["jid1-AQqSMBYb0a8ADg@jetpack"]
+}
+```
+
+For macOS store the file in: `~/Library/Application Support/Mozilla/NativeMessagingHosts/gpgmejson.json`
+
+For Linux: `~/.mozilla/native-messaging-hosts/gpgmejson.json`
 
 # Debugging
 
