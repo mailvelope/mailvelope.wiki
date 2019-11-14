@@ -9,14 +9,14 @@ You can download the actual version of translations in PDF format.
 
 **Japanese (ja)**
 
-* [documentation(v3.2)](files/docu_ja_v3.2.pdf)
+* [documentation(v4.0)](files/docu_ja_v4.0.pdf)
 
-* [FAQ (v3.2)](files/faq_ja_v3.2.pdf)
+* [FAQ (v4.0)](files/faq_ja_v4.0.pdf)
 
 
 **Lithuanian (lt)**
 
-* [documentation(v3.2)](files/docu_lt_3.2.pdf)
+* [documentation(v4.0)](files/docu_lt_4.0.pdf)
 
 
 **Persian (fa)**
@@ -36,6 +36,7 @@ You can download the actual version of translations in PDF format.
 **Turkish (tr)**
 
 * [documentation(v.4.0)](files/docu_tr_v4.0.pdf)
+* [FAQ (v4.0)](files/faq_tr_v4.0.pdf)
 
 We're including here all translations of the mailvelope FAQ and documentation files, currently available through the work of [localizationlab.org](https://www.localizationlab.org/) on [transifex.com](https://transifex.com). Please note, that the translations may be outdated due to the ongoing process of development on mailvelope. The version numbers indicate the version of mailvelope they are originally written for. 
 If you're missing a language, you may consider contributing on transifex.com
