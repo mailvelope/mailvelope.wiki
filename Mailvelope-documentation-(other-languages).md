@@ -16,7 +16,7 @@ You can download the actual version of translations in PDF format.
 
 **Lithuanian (lt)**
 
-* [documentation(v4.0)](files/docu_lt_4.0.pdf)
+* [documentation(v4.0)](files/docu_lt_v4.0.pdf)
 
 
 **Persian (fa)**
