@@ -26,9 +26,11 @@ If Gpg4win is already installed on the system without browser integration, then 
 
 ### macOS
 
-`gpgme` is available with the packet manager Homebrew:
+`gpgme` needs to be build from the sources.
 
-`brew install gpgme`
+Follow the instructions at https://github.com/mailvelope/mailvelope/issues/699#issuecomment-572539370 if you have already GPGTools installed.
+
+Alternatively, check out https://github.com/mailvelope/mailvelope/issues/699#issuecomment-572550390 if you would like to install `gpg` and its dependencies via Homebrew.
 
 Manual installation of app manifest file is required, see next section.
 
