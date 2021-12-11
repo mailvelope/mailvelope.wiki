@@ -14,7 +14,7 @@ You can download the actual version of translations in PDF format.
 * [FAQ (v5.0)](files/faq_my_v5.0.pdf)
 
 
-** Hebrew (he)**
+**Hebrew (he)**
 
 * [documentation(v5.0)](files/docu_he_v5.0.pdf)
 
