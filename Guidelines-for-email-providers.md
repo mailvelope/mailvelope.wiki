@@ -1,7 +1,7 @@
 
 ## Test the integration and report issues
 
-Designed as a universal toolbox for enhancing web applications with PGP encryption, Mailvelope works with a wide range of email providers and websites. Please follow https://www.mailvelope.com/en/faq#activate_site to activate Mailvelope for your web application and let us know if you run into any issues.
+Designed as a universal toolbox for enhancing web applications with PGP encryption, Mailvelope works with a wide range of email providers and websites. Please follow https://mailvelope.com/en/faq/#not_on_list to activate Mailvelope for your web application and let us know if you run into any issues.
 
 ## Inclusion in the default authorized domain list
 
