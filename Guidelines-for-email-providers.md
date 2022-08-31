@@ -11,7 +11,7 @@ Even if not included in the default authorized domain list, you can instruct you
 As we’re often asked to include new websites to our default domain list, we decided to set up some criteria for this process.
 
 First of all: We appreciate your interest in cooperating with Mailvelope and we would like to support you with the integration. Please ensure that you’ve taken the following steps, before applying for inclusion to our default domain list:
-* Your application is live and has a significant number of users.
+* Your application is live and has a significant number of users (100k and above).
 * Mention on your website that your application can be used in combination with the Mailvelope extension and provide links to www.mailvelope.com.
 * Make sure Mailvelope works by thoroughly testing all possible scenarios (on Firefox, Chrome and Edge). Should you find a malfunction which is caused by Mailvelope, we’re glad to hear from you as we’re always striving to improve our product. In case of limitations due to your specific environment, please communicate them to your users.
 * Provide a documentation how to use Mailvelope with your application. The documentation should include at least the setup process.
