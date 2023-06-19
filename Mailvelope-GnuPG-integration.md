@@ -9,9 +9,10 @@ For a successful integration, the following is required:
 * Mailvelope (min. version 5.0) is installed in the browser 
 * GnuPG (min. version 2.4.0) is installed on the system
 * `gpgme` (min. version 1.19.0) is installed on the sytem
-* For the Mailvelope extension to successfully communicate with `gpgme`, an “app manifest file” `(gpgmejson.json)` is needed by your browser. The contents of his file and its location differ depending on the browser you use. For details see instructions below.
+* For the Mailvelope extension to successfully communicate with `gpgme`, an “app manifest file” `(gpgmejson.json)` is needed by your browser. The contents of his file and its location differ depending on the browser you use. For details see instructions [here](https://github.com/mailvelope/mailvelope/wiki/Creating-the-app-manifest-file-on-macOS-and-Linux).
 
 ## Installation of GnuPG and `gpgme`
+
 
 ### Windows
 
@@ -23,6 +24,7 @@ Download and install the newest version of [Gpg4win](https://www.gpg4win.de/inde
 
 As the manifest file for Brave is currently (6/16/2023) not registered automatically during the installation of Gpg4win you can follow these [instructions](https://blog.rac.me.uk/2022/06/15/getting-mailvelope-working-on-brave-browser/) to register the `gpgmejson.json` file manually.
 
+
 ### macOS
 
 For installing GnuPG and `gpgme` you need the packet manager [Homebrew](https://brew.sh/). If Homebrew is not installed on your system yet, install it following the instructions on their website or here on [GitHub](https://mac.install.guide/homebrew/3.html).
@@ -30,13 +32,13 @@ For installing GnuPG and `gpgme` you need the packet manager [Homebrew](https://
 To install `gpgme` with the help of Homebrew use the terminal command: `brew install gpgme`
 If GnuPG is not already installed on your system this will install GnuPG too.
 
-Once you have installed `gpgme` and GnuPG successfully, follow the instructions here on how to create and where to put the app manifest file depending on your browser.
+Once you have installed `gpgme` and GnuPG successfully, follow the instructions [here](https://github.com/mailvelope/mailvelope/wiki/Creating-the-app-manifest-file-on-macOS-and-Linux) on how to create and where to put the app manifest file depending on your browser.
 
 
 ### Linux
 
 Install gpgme. How to do this in your distribution might vary. Search for `libgpgme` within your distribution or in third party repositories. If GnuPG is not already installed on your system this will install GnuPG too.
-Once you have installed `gpgme` and GnuPG successfully, follow the instructions here on how to create and where to put the app manifest file depending on your browser.
+Once you have installed `gpgme` and GnuPG successfully, follow the instructions [here](https://github.com/mailvelope/mailvelope/wiki/Creating-the-app-manifest-file-on-macOS-and-Linux) on how to create and where to put the app manifest file depending on your browser.
 
 
 ## Steps after installation
