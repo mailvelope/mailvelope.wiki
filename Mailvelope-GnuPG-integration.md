@@ -14,6 +14,7 @@ For a successful integration, the following is required:
 ## Installation of GnuPG and `gpgme`
 
 
+
 ### Windows
 
 Download and install the newest version of [Gpg4win](https://www.gpg4win.de/index.html). It has all the required components for integration with Mailvelope. Installation of `gpgme` is included when installing Gpg4win.
@@ -23,6 +24,7 @@ Download and install the newest version of [Gpg4win](https://www.gpg4win.de/inde
 **Users of Brave Browser**
 
 As the manifest file for Brave is currently (6/16/2023) not registered automatically during the installation of Gpg4win you can follow these [instructions](https://blog.rac.me.uk/2022/06/15/getting-mailvelope-working-on-brave-browser/) to register the `gpgmejson.json` file manually.
+
 
 
 ### macOS
@@ -35,10 +37,12 @@ If GnuPG is not already installed on your system this will install GnuPG too.
 Once you have installed `gpgme` and GnuPG successfully, follow the instructions [here](https://github.com/mailvelope/mailvelope/wiki/Creating-the-app-manifest-file-on-macOS-and-Linux) on how to create and where to put the app manifest file depending on your browser.
 
 
+
 ### Linux
 
-Install gpgme. How to do this in your distribution might vary. Search for `libgpgme` within your distribution or in third party repositories. If GnuPG is not already installed on your system this will install GnuPG too.
+*Install gpgme. How to do this in your distribution might vary. Search for `libgpgme` within your distribution or in third party repositories. If GnuPG is not already installed on your system this will install GnuPG too.
 Once you have installed `gpgme` and GnuPG successfully, follow the instructions [here](https://github.com/mailvelope/mailvelope/wiki/Creating-the-app-manifest-file-on-macOS-and-Linux) on how to create and where to put the app manifest file depending on your browser.
+
 
 
 ## Steps after installation
