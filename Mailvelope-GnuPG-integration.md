@@ -1,105 +1,75 @@
 
-Mailvelope 3.0 added the option to directly use the native GnupGP backend. This page contains installation instructions and should serve as a knowledge collection for debugging if it does not work as expected.
+Mailvelope 3.0 added the option to directly use the native GnupGP backend. This page contains installation instructions for different Operating Systems and browsers. It also serves as a knowledge collection for debugging if anything should not work as expected.
 
-## Short description of the integration
+## Necessary components (all Operating Systems)
 
 Mailvelope uses [native messaging](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Native_messaging) to connect to `gpgme-json` which is an optional package of `gpgme` (GnuPG made Easy).
 
 For a successful integration, the following is required:
-* Mailvelope (min. version 3.0) is installed in the browser 
-* GnuPG (min. version 2.2) is installed on the system
-* `gpgme` (min. version 1.12.0) is installed
-* app manifest file is installed
+* Mailvelope (min. version 5.0) is installed in the browser 
+* GnuPG (min. version 2.4.0) is installed on the system
+* `gpgme` (min. version 1.19.0) is installed on the sytem
+* For the Mailvelope extension to successfully communicate with `gpgme`, an “app manifest file” `(gpgmejson.json)` is needed by your browser. The contents of his file and its location differ depending on the browser you use. For details see instructions below.
 
-## Permissions
-
-Mailvelope requires the `nativeMessaging` permission in the browser:
-* for Firefox this permission is requested during the installation of Mailvelope, no further action required.
-* for Chrome this is an optional permission, go to the Mailvelope settings -> Options -> General -> OpenPGP -> "Do you prefer to use GnuPG?" -> "Allow us to check availability" and confirm the additional permission in the browser popup.
-
-## Installation of `gpgme`
+## Installation of GnuPG and `gpgme`
 
 ### Windows
-[Gpg4win](https://www.gpg4win.de/index.html) (since version 3.1.3) has all required components for the integration with Mailvelope. **Important**: the option _"browser integration"_ has to be checked during the installation setup. This process will also create and register the app manifest files for Firefox and Chrome.
 
-If Gpg4win is already installed on the system without browser integration, then a re-installation with a current version of Gpg4win would be the most comfortable way to setup the browser integration.
+Download and install the newest version of [Gpg4win](https://www.gpg4win.de/index.html) It has all the required components for integration with Mailvelope. Installation of `gpgme` is included when installing Gpg4win.
+
+**Please note:**: the option _"browser integration"_ must be checked during the installation setup. This process will also create and register the app manifest files for Firefox and Chrome. If Gpg4win should be already installed on the system without browser integration, then a re-installation with a current version of Gpg4win would be the most comfortable way to setup the browser integration.
+
+**Users of Brave Browser**
+
+As the manifest file for Brave is currently (6/16/2023) not registered automatically during the installation of Gpg4win you can follow these [instructions](https://blog.rac.me.uk/2022/06/15/getting-mailvelope-working-on-brave-browser/) to register the `gpgmejson.json` file manually.
 
 ### macOS
 
-`gpgme` needs to be build from the sources.
+For installing GnuPG and `gpgme` you need the packet manager [Homebrew](https://brew.sh/). If Homebrew is not installed on your system yet, install it following the instructions on their website or here on [GitHub](https://mac.install.guide/homebrew/3.html).
 
-Follow the instructions at https://github.com/mailvelope/mailvelope/issues/699#issuecomment-572539370 if you have already GPGTools installed.
+To install `gpgme` with the help of Homebrew use the terminal command: `brew install gpgme`
+If GnuPG is not already installed on your system this will install GnuPG too.
 
-Alternatively, check out https://github.com/mailvelope/mailvelope/issues/699#issuecomment-572550390 if you would like to install `gpg` and its dependencies via Homebrew.
+Once you have installed `gpgme` and GnuPG successfully, follow the instructions here on how to create and where to put the app manifest file depending on your browser.
 
-Manual installation of app manifest file is required, see next section.
 
 ### Linux
 
-Packaging for Linux based distributions is still under development.
+Install gpgme. How to do this in your distribution might vary. Search for `libgpgme` within your distribution or in third party repositories. If GnuPG is not already installed on your system this will install GnuPG too.
+Once you have installed `gpgme` and GnuPG successfully, follow the instructions here on how to create and where to put the app manifest file depending on your browser.
 
-You may need to build `gpgme` by yourself from: https://dev.gnupg.org/source/gpgme.git
 
-Manual installation of app manifest file is required, see next section.
+## Steps after installation
 
-## App manifest file
+After successful installation the preferred encryption backend can be set in the Mailvelope App -> Options -> General.
 
-For the Mailvelope extension to successfully communicate with `gpgme`, an app manifest file is needed for the browser. It contains the path to the native messaging app `gpgme-json`, and the permitted browser extension IDs (in the examples below the standard extension ID of Mailvelope is used).
+Chrome will ask for your permission: Click on "Allow us to check availability" and confirm permission by within the popup shown by Chrome.
 
-### Chrome
-Create a file `gpgmejson.json` with the following content. Adjust "path" to the location of your `gpgme-json`.
+You should now be able to toggle between OpenPGP.js and GnuPG as shown below: 
 
-```
-{
-  "name": "gpgmejson",
-  "description": "JavaScript binding for GnuPG",
-  "path": "/usr/bin/gpgme-json",
-  "type": "stdio",
-  "allowed_origins": ["chrome-extension://kajibbejlbohfaggdiogboambcijhkke/"]
-}
-```
-
-For macOS store the file in: `~/Library/Application Support/Google/Chrome/NativeMessagingHosts/gpgmejson.json`
-
-For Linux: `~/.config/google-chrome/NativeMessagingHosts/gpgmejson.json`
-
-### Firefox
-Create a file `gpgmejson.json` with the following content. Adjust "path" to the location of your `gpgme-json`.
-```
-{
-  "name": "gpgmejson",
-  "description": "JavaScript binding for GnuPG",
-  "path": "/usr/bin/gpgme-json",
-  "type": "stdio",
-  "allowed_extensions": ["jid1-AQqSMBYb0a8ADg@jetpack"]
-}
-```
-
-For macOS store the file in: `~/Library/Application Support/Mozilla/NativeMessagingHosts/gpgmejson.json`
-
-For Linux: `~/.mozilla/native-messaging-hosts/gpgmejson.json`
-
-## Settings
-
-The preferred backend can be set in the Mailvelope App -> Options -> General
 
 ![](files/OpenPGP_prefs.png)
 
-After successful installation the GnuPG keyring is available in the keyring selection
+Additionally, you will now be able to choose between the "Main Keyring" and the GnuPG keyring in the top right corner of the Mailvelope Key Management Screen (Main Menu -> Key Management):
 
 ![](files/GnuPG_keyring_selection.png)
 
 # Debugging
 
+If GnuPG is not found by Mailvelope, try the following steps. Please report any difficulties in setting up GnuPG [here](https://github.com/mailvelope/mailvelope/issues) to help us keeping this wiki correct and up to date.
+
 ## On installation, Mailvelope states 'GnuPG is not available', although it is installed.
 
-There might be a timeout problem on first configuration. Try closing the browser after installation of Mailvelope, then reopening the browser the Mailvelope configuration again. The gnupg backend might just become available now.
+After finishing the above-shown steps according to your operating system and browser try the following:
+* Close and reopen your browser
+* Firefox: Go to `about:addons`. Use the toggle on the right beneath the three dots to disable and enable Mailvelope again.
+* Chrome/Brave: Go to `chrome://extensions/`. Use the toggle in the Mailvelope card to disable and enable Mailvelope again.
+* Make sure your manifest file is named `gpgmejson.json`, in accordance with the name property therein.
 
-To check if the integration works as expected, you should find a 'GnuPG keyring' in the Mailvelope key management tab, containing the keys known to your native gnupg backend.
 
-## [Windows] Is gpgme-json installed and properly configured?
+## [Windows] Is `gpgme-json` installed and properly configured?
 
-If the browser integration is installed, the nativeMessaging app consists of three parts described below. If it is not integrated, the second and third parts are missing.
+If the browser integration is installed, the NativeMessaging app consists of three parts described below. If it is not integrated, the second and third parts are missing.
 Currently (as of Gpg4win 3.1.7) the browser integration is not checked by default (see the reasons described in the gnupg [bug tracker](https://dev.gnupg.org/T4297) )
 
 1. the binary `gpgme-json.exe`, (installed alongside gp4win, usually in a directory like (`C: \Program 
