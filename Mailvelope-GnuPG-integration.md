@@ -40,7 +40,7 @@ Once you have installed `gpgme` and GnuPG successfully, follow the instructions 
 
 ### Linux
 
-*Install gpgme. How to do this in your distribution might vary. Search for `libgpgme` within your distribution or in third party repositories. If GnuPG is not already installed on your system this will install GnuPG too.
+Install `gpgme`. How to do this in your distribution might vary. Search for `libgpgme` within your distribution or in third party repositories. If GnuPG is not already installed on your system this will install GnuPG too.
 Once you have installed `gpgme` and GnuPG successfully, follow the instructions [here](https://github.com/mailvelope/mailvelope/wiki/Creating-the-app-manifest-file-on-macOS-and-Linux) on how to create and where to put the app manifest file depending on your browser.
 
 
