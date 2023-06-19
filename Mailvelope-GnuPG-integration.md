@@ -16,7 +16,7 @@ For a successful integration, the following is required:
 
 ### Windows
 
-Download and install the newest version of [Gpg4win](https://www.gpg4win.de/index.html) It has all the required components for integration with Mailvelope. Installation of `gpgme` is included when installing Gpg4win.
+Download and install the newest version of [Gpg4win].(https://www.gpg4win.de/index.html) It has all the required components for integration with Mailvelope. Installation of `gpgme` is included when installing Gpg4win.
 
 **Please note:**: the option _"browser integration"_ must be checked during the installation setup. This process will also create and register the app manifest files for Firefox and Chrome. If Gpg4win should be already installed on the system without browser integration, then a re-installation with a current version of Gpg4win would be the most comfortable way to setup the browser integration.
 
