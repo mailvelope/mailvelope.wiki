@@ -1,6 +1,6 @@
 For the Mailvelope extension to successfully communicate with `gpgme`, an app manifest file is needed for the browser. It contains the path to the native messaging app `gpgme-json`, and the permitted browser extension IDs.
 
-##Chrome
+## Chrome
 
 Create a file `gpgmejson.json` with the following content. Adjust `"path"` to the location of your `gpgme-json`.
 ```
@@ -16,7 +16,7 @@ Create a file `gpgmejson.json` with the following content. Adjust `"path"` to th
 For **macOS** store the file in: `~/Library/Application Support/Google/Chrome/NativeMessagingHosts/gpgmejson.json`
 For **Linux:** `~/.config/google-chrome/NativeMessagingHosts/gpgmejson.json`
 
-##Brave
+## Brave
 
 Follow the instructions for Chrome for creating the `gpgmejson.json` file. 
 
@@ -26,7 +26,7 @@ For **macOS** store the file in: `~/Library/Application Support/Google/Chrome/Na
 For **Linux:** `~/.config/google-chrome/NativeMessagingHosts/gpgmejson.json`
 
 
-##Edge
+## Edge
 
 Create a file `gpgmejson.json` with the following content. Adjust "path" to the location of your gpgme-json.
 ```
@@ -45,7 +45,7 @@ For **Linux:** `~/.config/microsoft-edge/NativeMessagingHosts/gpgmejson.json`
 You may also check [here](https://learn.microsoft.com/en-us/microsoft-edge/extensions-chromium/developer-guide/native-messaging?tabs=v3%2Cwindows) about Edge dealing with `NativeMessagingHosts`.
 
 
-##Firefox
+## Firefox
 
 Create a file `gpgmejson.json` with the following content. Adjust `"path"` to the location of your `gpgme-json`.
 
