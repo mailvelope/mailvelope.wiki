@@ -7,7 +7,7 @@ For some other languages translations of the documentation and the FAQ can be fo
 Find information about security audits and fixed vulnerabilities in the [security section](https://github.com/mailvelope/mailvelope/wiki/Security).  
 For a list of providers, which use the Mailvelope API [look into the API support section](https://github.com/mailvelope/mailvelope/wiki/E-mail-providers-which-are-using-the-Mailvelope-API).
 
-Instructions for Mailvelope GnuPG integration for different OS and Browsers you will find [here](https://github.com/mailvelope/mailvelope/wiki/Mailvelope-GnuPG-integration)
+Informations on Mailvelope GnuPG integration for different OS and Browsers you will find [here](https://github.com/mailvelope/mailvelope/wiki/Mailvelope-GnuPG-integration)
 
 Some known paid projects related to Mailvelope are documented:
  * [MW2018 contract](mw2018) since January 2018: crypto HTML-forms, native GnuPG option, improved OpenPGPjs.
