@@ -1,5 +1,5 @@
 
-Since Mailvelope v3.0 you have the option to choose between using OpenPGP.js (default) and a native GnupGP backend. In most cases this has to be installed on your system before it can be found and used by Mailvelope. After a clean installation OpenPGP preferences (Dashboard -> Options -> General) will therefore look as follows:
+Since Mailvelope v3.0 you have the option to choose between using OpenPGP.js (default) and a native GnupGP backend. In most cases this has to be installed on your system before it can be found and used by Mailvelope. After installation of Mailvelope OpenPGP preferences (Dashboard -> Options -> General) will therefore look as follows:
 <img width="1189" alt="PGP_preferences_new_install" src="https://github.com/mailvelope/mailvelope/assets/16149393/7c6b7e1d-1ecd-49de-a7fa-f2c5eeba8fb7">
 
 
