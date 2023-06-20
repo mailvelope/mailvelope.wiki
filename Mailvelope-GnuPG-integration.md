@@ -1,6 +1,7 @@
 
-Since Mailvelope v3.0 you have the option to choose between using OpenPGP.js (default) and a native GnupGP backend. In most cases this has to be installed on your system before it can be found and used by Mailvelope. After a clean installation OpenPGP preferences (Dashboard -> Options -> General) will therefore look as follows
-<img width="720" alt="PGP_preferences_new_install" src="https://github.com/mailvelope/mailvelope/assets/16149393/fedf4adc-cb0f-405b-93e9-5e77d1d2fcbe">
+Since Mailvelope v3.0 you have the option to choose between using OpenPGP.js (default) and a native GnupGP backend. In most cases this has to be installed on your system before it can be found and used by Mailvelope. After a clean installation OpenPGP preferences (Dashboard -> Options -> General) will therefore look as follows:
+<img width="1189" alt="PGP_preferences_new_install" src="https://github.com/mailvelope/mailvelope/assets/16149393/7c6b7e1d-1ecd-49de-a7fa-f2c5eeba8fb7">
+
 
 This page contains installation instructions for GnuPG integration on different operating systems and browsers. It also serves as a knowledge collection for debugging if anything should not work as expected. Feel free to report any difficulties in setting up GnuPG [here](https://github.com/mailvelope/mailvelope/issues) to help us keeping this wiki correct and up to date.
 
