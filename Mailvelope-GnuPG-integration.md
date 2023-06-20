@@ -109,3 +109,14 @@ Currently (as of Gpg4win 3.1.7) the browser integration is not checked by defaul
  - How the app is called, where it is, and which extensions are allowed to use it. Currently, it comes with the 
  Mailvelope extension id only.
  - For debugging, this id could be checked if it matches the correct id.
+
+
+## [macOS Aplle Silicon Chip]  It works when my browser is started by terminal command, but not when it is launched from the dock
+
+If this should be the case you also need to add the path where you put your gpgme-json to launchd. If you have put it for example into `/opt/homebrew/bin`:
+
+```sudo launchctl config system path /opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin```
+
+```sudo launchctl config user path /opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin```
+
+Then restart the system.
