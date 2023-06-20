@@ -1,6 +1,6 @@
 For the Mailvelope extension to successfully communicate with `gpgme`, an app manifest file is needed for the browser. It contains the path to the native messaging app `gpgme-json`, and the permitted browser extension IDs.
 
-**Note:** If you're working on a system with **Apple Silicon Chip** please follow this instructions.
+**Note:** If you're working on a system with **Apple Silicon Chip** please follow [this](https://github.com/mailvelope/mailvelope/wiki/Creating-app-manifest-file-on-macOS-(Apple-Silicon)) instructions.
 
 After creating the app manifest file, return to [Steps after installation](https://github.com/mailvelope/mailvelope/wiki/Mailvelope-GnuPG-integration#steps-after-installation).
 
