@@ -2,7 +2,7 @@ For the Mailvelope extension to successfully communicate with `gpgme`, an app ma
 
 **Note:*** If you're working on a system with **Apple Silicon Chip** please follow this instructions.
 
-After finishing this steps, return to [Steps after installation](https://github.com/mailvelope/mailvelope/wiki/Mailvelope-GnuPG-integration#steps-after-installation)
+After creating the app manifest file, return to [Steps after installation](https://github.com/mailvelope/mailvelope/wiki/Mailvelope-GnuPG-integration#steps-after-installation)
 
 ## Chrome
 
@@ -73,4 +73,4 @@ For **Linux:** `~/.mozilla/native-messaging-hosts/gpgmejson.json`
 
 
 ***
-After finishing this steps, return to [Steps after installation](https://github.com/mailvelope/mailvelope/wiki/Mailvelope-GnuPG-integration#steps-after-installation)
+After creating the app manifest file, return to [Steps after installation](https://github.com/mailvelope/mailvelope/wiki/Mailvelope-GnuPG-integration#steps-after-installation)
