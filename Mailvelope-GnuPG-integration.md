@@ -1,5 +1,7 @@
 
-Mailvelope 3.0 added the option to directly use the native GnupGP backend. This page contains installation instructions for different Operating Systems and browsers. It also serves as a knowledge collection for debugging if anything should not work as expected.
+Since Mailvelope v3.0 you have the option to choose between using OpenPGP.js (default) and a native GnupGP backend. In most cases this has to be installed on your system before it can be found and used by Mailvelope.
+
+This page contains installation instructions for GnuPG integration on different operating systems and browsers. It also serves as a knowledge collection for debugging if anything should not work as expected. Feel free to report any difficulties in setting up GnuPG [here](https://github.com/mailvelope/mailvelope/issues) to help us keeping this wiki correct and up to date.
 
 ## Necessary components (all Operating Systems)
 
