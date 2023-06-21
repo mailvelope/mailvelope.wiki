@@ -25,7 +25,7 @@ Download and install the newest version of [Gpg4win](https://www.gpg4win.de/inde
 
 **Please note:** the option _"browser integration"_ must be checked during the installation setup. This process will also create and register the app manifest files for Firefox and Chrome. If Gpg4win should be already installed on the system without browser integration, then a re-installation with a current version of Gpg4win would be the most comfortable way to setup the browser integration.
 
-**Users of Brave Browser**
+**Brave Browser:**
 
 As the manifest file for Brave is currently (6/16/2023) not registered automatically during the installation of Gpg4win you can follow these [instructions](https://blog.rac.me.uk/2022/06/15/getting-mailvelope-working-on-brave-browser/) to register the `gpgmejson.json` file manually.
 
@@ -35,7 +35,7 @@ As the manifest file for Brave is currently (6/16/2023) not registered automatic
 
 ### macOS
 
-For installing GnuPG and `gpgme` you need the packet manager [Homebrew](https://brew.sh/). If Homebrew is not installed on your system yet, install it following the instructions on their website or here on [GitHub](https://mac.install.guide/homebrew/3.html).
+For installing GnuPG and `gpgme` you need the package manager [Homebrew](https://brew.sh/). If Homebrew is not installed on your system yet, install it following the instructions on their website or here on [GitHub](https://mac.install.guide/homebrew/3.html).
 
 To install `gpgme` with the help of Homebrew use the terminal command: `brew install gpgme`
 If GnuPG is not already installed on your system this will install GnuPG too.
