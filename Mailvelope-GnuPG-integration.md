@@ -115,7 +115,7 @@ Currently (as of Gpg4win 3.1.7) the browser integration is not checked by defaul
  - For debugging, this id could be checked if it matches the correct id.
 
 
-## [macOS Aplle Silicon Chip]  It works when my browser is started by terminal command, but not when it is launched from the dock
+## [macOS Apple Silicon Chip]  It works when my browser is started by terminal command, but not when it is launched from the dock
 
 If this should be the case you also need to add the path where you put your gpgme-json to launchd:
 
