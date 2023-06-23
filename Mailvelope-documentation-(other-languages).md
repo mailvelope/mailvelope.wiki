@@ -19,7 +19,7 @@ You can download the actual version of translations in PDF format.
 * [documentation(v4.4)](files/docu_he_v4.4.pdf)
 
 
-**Indonesian**
+**Indonesian (id)**
 
 * [documentation (v5.0)](https://github.com/mailvelope/mailvelope/files/11846880/dokum_id_v5.0.pdf)
 
@@ -31,6 +31,12 @@ You can download the actual version of translations in PDF format.
 * [documentation(v4.0)](files/docu_ja_v4.0.pdf)
 
 * [FAQ (v4.0)](files/faq_ja_v4.0.pdf)
+
+**Khmer (km)**
+
+* [documentation(v5.0)](https://github.com/mailvelope/mailvelope/files/11849151/docu_km_v5.0.pdf)
+
+* [FAQ (v5.0)](https://github.com/mailvelope/mailvelope/files/11849153/faq_km_v5.0.pdf)
 
 
 **Lithuanian (lt)**
