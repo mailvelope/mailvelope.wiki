@@ -21,7 +21,7 @@ You can download the actual version of translations in PDF format.
 
 **Indonesian**
 
-* [documentation (v5.0)](https://github.com/mailvelope/mailvelope/files/11846810/doku_id_v5.0.pdf)
+* [documentation (v5.0)](https://github.com/mailvelope/mailvelope/files/11846880/dokum_id_v5.0.pdf)
 
 * [FAQ (v5.0)](https://github.com/mailvelope/mailvelope/files/11846819/faq_id_v5.0.pdf)
 
