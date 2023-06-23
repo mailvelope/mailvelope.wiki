@@ -19,6 +19,13 @@ You can download the actual version of translations in PDF format.
 * [documentation(v4.4)](files/docu_he_v4.4.pdf)
 
 
+**Indonesian**
+
+* [documentation (v5.0)](https://github.com/mailvelope/mailvelope/files/11846810/doku_id_v5.0.pdf)
+
+* [FAQ (v5.0)](https://github.com/mailvelope/mailvelope/files/11846819/faq_id_v5.0.pdf)
+
+
 **Japanese (ja)**
 
 * [documentation(v4.0)](files/docu_ja_v4.0.pdf)
