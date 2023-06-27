@@ -9,9 +9,10 @@ You can download the actual version of translations in PDF format.
 
 **Burmese (my)**
 
-* [documentation(v4.4)](files/docu_my_v4.4.pdf)
+* [documentation(v5.0)](https://github.com/mailvelope/mailvelope/files/11880572/docu_my_v5.0.pdf)
 
-* [FAQ (v4.4)](files/faq_my_v4.4.pdf)
+* [FAQ (v5.0)](https://github.com/mailvelope/mailvelope/files/11880579/faq_my_v5.0.pdf)
+
 
 
 **Hebrew (he)**
