@@ -1,5 +1,9 @@
 You can download the actual version of translations in PDF format.
 
+**Arabic**
+
+* [FAQ (v5.0)](https://github.com/mailvelope/mailvelope/files/12323247/faq_ar_v5.0.pdf)
+
 **Azerbaijani (az)**
 
 * [documentation(v3.2)](files/docu_az_v3.2.pdf)
