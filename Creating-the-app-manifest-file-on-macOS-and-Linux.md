@@ -30,6 +30,8 @@ Follow the instructions for Chrome for creating the `gpgmejson.json` file.
 For **macOS** store the file in: `~/Library/Application Support/Google/Chrome/NativeMessagingHosts/gpgmejson.json`
 
 For **Linux:** `~/.config/google-chrome/NativeMessagingHosts/gpgmejson.json`
+**Update 4/9/2024**:It seems that Brave started to behave different (at least on some distributions) and now uses the Brave file structure searching for the `gpgmejson.json` file. In this case please try:
+`$HOME/.config/BraveSoftware/Brave-Browser/NativeMessagingHosts/`
 
 
 ## Edge
