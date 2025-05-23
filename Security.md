@@ -12,6 +12,7 @@
 
 ### Fixed vulnerabilities
 
+* **Signature Spoofing Vulnerability in Mailvelope via OpenPGP.js**. _(fixed in Mailvelope v6.1.0)_ [Security advisory](https://github.com/mailvelope/mailvelope/wiki/Security-Advisory:-Signature-Spoofing-Vulnerability-in-Mailvelope-via-OpenPGP.js)
 * **Clickjacking ([CVE-2019-9147](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-9147))**. _(fixed in Mailvelope v3.1.0)_
 * **Missing Message and Key Validity Checks ([CVE-2019-9148](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-9148))**. _(fixed in Mailvelope v3.3.0)_
 * **Private Key Operations Require no User Interaction ([CVE-2019-9149](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-9149))**. _(fixed in Mailvelope v3.3.0)_
