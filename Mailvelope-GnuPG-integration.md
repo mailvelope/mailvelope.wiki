@@ -56,7 +56,7 @@ brew install pinentry-mac
 
 Then configure GnuPG to use it. Open (or create) the file `~/.gnupg/gpg-agent.conf` and add the following line:
 
-**Apple Silicon Macs (M):**
+**Apple Silicon Macs:**
 ```
 pinentry-program /opt/homebrew/bin/pinentry-mac
 ```
