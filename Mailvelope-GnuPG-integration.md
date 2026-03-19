@@ -42,6 +42,39 @@ If GnuPG is not already installed on your system this will install GnuPG too.
 
 Once you have installed `gpgme` and GnuPG successfully, follow the instructions [here](https://github.com/mailvelope/mailvelope/wiki/Creating-the-app-manifest-file-on-macOS-and-Linux) on how to create and where to put the app manifest file depending on your browser.
 
+#### Configure pinentry for Mailvelope
+
+The default GnuPG installation via Homebrew uses a terminal-based pinentry program for passphrase entry. Since Mailvelope communicates with GnuPG through native messaging (not a terminal), this default pinentry cannot work and you will see an error:
+
+> Inappropriate ioctl for device
+
+To fix this, install `pinentry-mac`, which provides a native macOS dialog for passphrase entry:
+
+```bash
+brew install pinentry-mac
+```
+
+Then configure GnuPG to use it. Open (or create) the file `~/.gnupg/gpg-agent.conf` and add the following line:
+
+**Apple Silicon Macs (M):**
+```
+pinentry-program /opt/homebrew/bin/pinentry-mac
+```
+
+**Intel Macs:**
+```
+pinentry-program /usr/local/bin/pinentry-mac
+```
+
+If you are unsure which path to use, run `which pinentry-mac` in your terminal.
+
+Finally, restart the GnuPG agent to apply the change:
+
+```bash
+gpgconf --kill gpg-agent
+```
+
+After this, Mailvelope will be able to prompt for your passphrase through a native macOS dialog window.
 
 ***
 
@@ -115,7 +148,7 @@ Currently (as of Gpg4win 3.1.7) the browser integration is not checked by defaul
  - For debugging, this id could be checked if it matches the correct id.
 
 
-## [macOS Apple Silicon Chip]  It works when my browser is started by terminal command, but not when it is launched from the dock
+## [macOS Apple Silicon]  It works when my browser is started by terminal command, but not when it is launched from the dock
 
 If this should be the case you also need to add the path where you put your gpgme-json to launchd:
 
