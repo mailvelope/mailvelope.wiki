@@ -1,13 +1,13 @@
 ### Security Audits
 
-* **Feb. 2025**: [Security Audit of Mailvelope by 0xche](https://mailvelope.com/0xche_mailvelope_report_V3.pdf)
+* **Feb. 2025**: [Security Audit of Mailvelope by 0xche](https://mailvelope.com/pdf/0xche_mailvelope_report_V3.pdf)
 * **Feb. 2019**: [Security Audit of Mailvelope by SEC Consult](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/Studies/Mailvelope_Extensions/Mailvelope_Extensions_pdf.html) (BSI)
 * **Feb. 2017**: Security Audit of Mailvelope by Cure53 (Posteo)
 * **Dec. 2015**: Security Audit of Mailvelope by Cure53 (1und1)
 * **Jul. 2015**: Security Audit of Mailvelope API by Cure53 (1und1)
 * **Dec. 2014**: Security Audit of Mailvelope API by Cure53 (1und1)
 * **Oct. 2014**: Pentest Mailvelope integrated editor by Cure53 (1und1)
-* **May  2014**: [Penetration test of Firefox add-on](https://www.mailvelope.com/Mailvelope-iSEC-Final-v1.2.pdf) by iSECpartners (OTF)
+* **May  2014**: [Penetration test of Firefox add-on](https://www.mailvelope.com/pdf/Mailvelope-iSEC-Final-v1.2.pdf) by iSECpartners (OTF)
 * **Feb. 2014**: [Security audit of OpenPGP.js](https://github.com/openpgpjs/openpgpjs/wiki/Cure53-security-audit) by Cure53 (OTF)
 * **Feb. 2013**: [Penetration test of Chrome extension](https://cure53.de/pentest-report_mailvelope.pdf) by Cure53 (OTF)
 
